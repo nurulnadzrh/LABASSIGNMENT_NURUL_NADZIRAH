@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Electricity Bills Calculator</string>
+    <string name="copyright">Copyright © 2025 Nurul Nadzirah binti Kamarul Azhar. All rights reserved.</string>
+    <string name="about">This Application is created in 2025 which the main objective is to make users easily calculate the electric bills with user-friendly interface.</string>
+    <string name="welcome_message">Welcome to Electricity Calculator Bills!</string>
+    <string name="welcome_subtitle">Feel free to calculate electric bill fast and easy.</string>
+    <string name="calculate_title">Calculate Your Electricity Bill</string>
+    <string name="unit_hint">Enter number of units (kWh)</string>
+    <string name="rebate_hint">Enter rebate percentage (0% - 5%)</string>
+    <string name="calculate_button">Calculate</string>
+    <string name="how_to_use_text">
+    How To Use This Application
+
+    1. Select the billing month from January to December.
+    2. Enter the amount of electricity used in kilowatt-hours (kWh).
+    3. Enter the rebate percentage (if applicable).
+    4. Click the Calculate button to compute the total electricity charges.
+    5. The total charges will be displayed on the screen.
+    6. You may choose to Save the entered information or Delete it if no longer needed.
+</string>
+
+    <string name="total_bill_initial">Total Bill: RM 0.00</string>
+    <string-array name="months_array">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+</resources>
